@@ -18,11 +18,11 @@ The dll contains the `ChildWindow` and a helper class `ChildWindowManager`.
 
 ## Getting started
 
+* [Samples][samples]
 * [Properties][properties]
 * [Methods][methods]
 * [Events][events]
 * [ChildWindowManager][childwindowmanager]
-* [Samples][samples]
 
 ## Want to say thanks?
  * Hit the :star: Star :star: button
@@ -31,7 +31,7 @@ The dll contains the `ChildWindow` and a helper class `ChildWindowManager`.
 
 The MIT License (MIT)
 
-Copyright (c) 2014-2015 Jan Karger
+Copyright (c) 2014-2017 Jan Karger
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

@@ -1,4 +1,3 @@
-# SimpleChildWindow
 * [Home][home]
 * [Properties][properties]
 * [Methods][methods]

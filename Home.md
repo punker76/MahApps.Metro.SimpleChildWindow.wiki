@@ -16,10 +16,18 @@ The dll contains the `ChildWindow` and a helper class `ChildWindowManager`.
 
 **MahApps.Metro.SimpleChildWindow** can be installed via [NuGet](https://www.nuget.org/packages/MahApps.Metro.SimpleChildWindow).
 
+## Getting started
+
+* [Properties][properties]
+* [Methods][methods]
+* [Events][events]
+* [ChildWindowManager][childwindowmanager]
+* [Samples][samples]
+
 ## Want to say thanks?
  * Hit the :star: Star :star: button
 
-# License
+## License
 
 The MIT License (MIT)
 
@@ -42,3 +50,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+[properties]: https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki/Properties
+[methods]: https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki/Methods
+[events]: https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki/Events
+[childwindowmanager]: https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki/ChildWindowManager
+[samples]: https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki/Samples

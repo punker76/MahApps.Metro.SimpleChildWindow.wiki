@@ -1,33 +1,41 @@
-### ChildWindow Properties
-
 | Property | Description |
 | --- | --- |
-| `AllowMove` (`bool` default `false`) | The child window can be moved by the title bar |
-| `IsModal` (`bool` default `true`) | The overlay takes the mouse events if an overlay brush exists (by default it is black with an opacity) |
-| `OverlayBrush` (`Brush` default `Transparent`) | The brush for the overlay container. The theme defines this to a black solid brush with an opacity |
-| `ShowTitleBar` (`bool` default `true`) | Show/hides the title bar |
-| `TitleBarHeight` (`int` default `30`) | Sets the title bar height |
-| `TitleBarBackground` (`Brush` default `WindowTitleColorBrush` from MahApps.Metro) | The title bar background |
-| `TitleForeground` (`Brush` default `IdealForegroundColorBrush` from MahApps.Metro) | The title foreground |
-| `Title` (`string`) | The title for the child window |
-| `TitleFontSize` (`double` default `WindowTitleFontSize` from MahApps.Metro) | |
-| `TitleFontFamily` (`FontFamily` default `HeaderFontFamily` from MahApps.Metro) | |
-| `Icon` (`object`) | Defines an icon for the title bar |
-| `IconTemplate` (`DataTemplate`) | Defines a template for the `Icon` or something else |
-| `ShowCloseButton` (`bool` default `false`) | Show a close button on the title bar |
-| `CloseOnOverlay` (`bool` default `false`) | If set to `true` the `ChildWindow` can be closed by clicking on the overlay. |
-| `CloseByEscape` (`bool` default `true`) | If set to `true` the `ChildWindow` can be closed by the Escape key. |
-| `CloseButtonStyle` (`Style` default `MetroWindowButtonStyle` from MahApps.Metro) | Defines the style for the close button |
-| `CloseButtonCommand` (`ICommand`) | Defines a command for the close button. This command will be only executed if the `Close` method was called. |
-| `CloseButtonCommandParameter` (`object`) | Defines a (bindable) parameter for the close button command |
-| `IsOpen` (`bool`) | Show or closes the child window |
-| `ChildWindowWidth` (`double`) | Defines the width for the child window |
-| `ChildWindowHeight` (`double`) | Defines the height for the child window |
-| `EnableDropShadow` (`bool` default `true`) | Shows a shadow (glow) around the child window |
-| `GlowBrush` (`SolidColorBrush` default `Black`) | Defines the glow (shadow) for the child window |
-| `BorderBrush` | Defines the brush for the child window border |
-| `BorderThickness` |  Defines the border thickness for the child window |
-| `FocusedElement` (`FrameworkElement`) | Which element should be focused after open the child window (if no element is defined, the first element will be focused) |
-| `AllowFocusElement` (`bool` default `true`) | Defines if the child window should focus an element |
-| `VerticalContentAlignment` | Defines the vertical position of the child window |
-| `HorizontalContentAlignment` | Defines the horizontal position of the child window |
+| `AllowFocusElement` (`bool`) | Indicates whether if the child window should focus an element. (property default: `true`) |
+| `AllowMove` (`bool`) | Indicates whether the child window can be moved with the TitleBar inside the overlay container. (property default: `false`) |
+| `AutoCloseInterval` (`long`) | Gets or sets the time in milliseconds when the child window should auto close. (property default: `5000L`) |
+| `BorderBrush` (`Brush`) | Defines the border brush for the child window. (property default: `null`) |
+| `BorderThickness` |  Defines the border thickness for the child window. |
+| `ChildWindowHeight` (`double`) | Defines the height for the child window. (property default: `Double.NaN`) |
+| `ChildWindowResult` (`object`) | Gets the child window result when the dialog was closed. |
+| `ChildWindowWidth` (`double`) | Defines the width for the child window. (property default: `Double.NaN`) |
+| `CloseButtonCommand` (`ICommand`) | Defines a command for the close button. This command will only be executed if the `Close` method was called. (property default: `null`) |
+| `CloseButtonCommandParameter` (`object`) | Defines a (bindable) parameter for the close button command. (property default: `null`) |
+| `CloseButtonStyle` (`Style`) | Defines the style for the close button. (property default: `null`, style default: `MetroWindowButtonStyle` from MahApps.Metro) |
+| `CloseByEscape` (`bool`) | Indicates whether the child window can be closed by the Escape key. (property default: `true`) |
+| `CloseOnOverlay` (`bool`) | Indicates whether the child window can be closed by clicking on the overlay. (property default: `false`) |
+| `EnableDropShadow` (`bool`) | Indicates whether a shadow (glow) is shown or not around the child window. (property default: `true`) |
+| `FocusedElement` (`FrameworkElement`) | Defines which element should be focused after the child window opens (if no element is defined, the first focusable element will be focused). |
+| `GlowBrush` (`SolidColorBrush`) | Defines the shadow (glow) for the child window. (property default: `Black`) |
+| `HorizontalContentAlignment` | Defines the horizontal position of the child window. (property default: `Center`) |
+| `Icon` (`object`) | Defines an icon for the title bar. |
+| `IconTemplate` (`DataTemplate`) | Defines a template for the `Icon`. (property default: `null`) |
+| `IsAutoCloseEnabled` (`bool`) | Indicates whether the child window should auto close after the value of `AutoCloseInterval` has passed. (property default: `false`) |
+| `IsModal` (`bool`) | Indicates wheter the child window is modal or not. If a `OverlayBrush` is set then it handles the mouse click event (property default: `true`)) |
+| `IsOpen` (`bool`) | Bindable property to show or close the child window. |
+| `IsWindowHostActive` (`bool`) | Indicates whether the host `Window` is active or not. (property default: `true`) |
+| `NonActiveBorderBrush` (`Brush`) | Defines the border brush for non-active status. (property default: `Gray`, style default: `NonActiveBorderColorBrush` from MahApps.Metro) |
+| `OverlayBrush` (`Brush`) | The brush for the overlay. (property default: `Transparent`, style default: `GrayBrush3` from MahApps.Metro) |
+| `ShowCloseButton` (`bool`) | Show or hide a close button on the title bar. (property default: `false`) |
+| `ShowTitleBar` (`bool`) | Show or hides the title bar. (property default: `true`) |
+| `Title` (`string`) | The title for the child window. |
+| `TitleBarBackground` (`Brush`) | The title bar background. (property default: `Transparent`, style default: `WindowTitleColorBrush` from MahApps.Metro) |
+| `TitleBarHeight` (`int`) | Sets the title bar height. (property default: `30`) |
+| `TitleBarNonActiveBackground` (`Brush`) | Defines the title bar background for non-active status. (property default: `Gray`, style default: `NonActiveWindowTitleColorBrush` from MahApps.Metro) |
+| `TitleCharacterCasing` (`CharacterCasing`) | Gets or sets the character casing of the title. (property default: `Normal`) |
+| `TitleFontFamily` (`FontFamily`) | The font family for the title. (property default: `SystemFonts.CaptionFontFamily`, style default: `HeaderFontFamily` from MahApps.Metro) |
+| `TitleFontSize` (`double`) | The font size for the title. (property default: `SystemFonts.CaptionFontSize`, style default: `WindowTitleFontSize` from MahApps.Metro) |
+| `TitleForeground` (`Brush`) | The title foreground. (property default: `Black`, style default: `IdealForegroundColorBrush` from MahApps.Metro) |
+| `TitleHorizontalAlignment` (`HorizontalAlignment`) | Gets or sets the title horizontal alignment. (property default: `Stretch`) |
+| `TitleTemplate` (`DataTemplate`) | Gets or sets the title content template to show a custom title. (property default: `null`, style default: template with `TextBlock` and `Margin="4"` and `TextTrimming="CharacterEllipsis"` ) |
+| `TitleVerticalAlignment` (`VerticalAlignment`) | Gets or sets the title vertical alignment. (property default: `Center`) |
+| `VerticalContentAlignment` | Defines the vertical position of the child window. (property default: `Center`) |

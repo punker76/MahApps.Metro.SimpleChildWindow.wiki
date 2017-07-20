@@ -54,7 +54,7 @@ It will raise the `Closing` event and execute the `CloseButtonCommand`. After su
 
 You can pass a child window result if you use the `ShowChildWindowAsync` method from the `ChildWindowManager`.
 
-### ChildWindow Events
+### Events
 
 | Event | Description |
 | --- | --- |

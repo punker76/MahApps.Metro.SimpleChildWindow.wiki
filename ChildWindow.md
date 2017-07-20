@@ -1,3 +1,5 @@
+### Properties
+
 | Property | Description |
 | --- | --- |
 | `AllowFocusElement` (`bool`) | Indicates whether if the child window should focus an element. (property default: `true`) |

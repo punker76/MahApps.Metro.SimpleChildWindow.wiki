@@ -10,10 +10,10 @@ The [NuGet](https://www.nuget.org/packages/MahApps.Metro.SimpleChildWindow) pack
 * [ChildWindow][childwindow]
 * [ChildWindowManager][childwindowmanager]
 
+![2017-07-20_23h20_40](https://user-images.githubusercontent.com/658431/28439414-2088537e-6da2-11e7-8d70-517924a2e158.png)
+
 ## Want to say thanks?
  * Hit the :star: Star :star: button
-
-![2017-07-20_23h20_40](https://user-images.githubusercontent.com/658431/28439414-2088537e-6da2-11e7-8d70-517924a2e158.png)
 
 ## License
 

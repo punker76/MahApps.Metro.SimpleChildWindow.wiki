@@ -26,6 +26,7 @@
 | `IsOpen` (`bool`) | Bindable property to show or close the child window. |
 | `IsWindowHostActive` (`bool`) | Indicates whether the host `Window` is active or not. (property default: `true`) |
 | `NonActiveBorderBrush` (`Brush`) | Defines the border brush for non-active status. (property default: `Gray`, style default: `NonActiveBorderColorBrush` from MahApps.Metro) |
+| `NonActiveGlowBrush` (`SolidColorBrush`) | Defines the shadow (glow) for non-active status. (property default: `Gray`, style default: `NonActiveBorderColorBrush` from MahApps.Metro) |
 | `OverlayBrush` (`Brush`) | The brush for the overlay. (property default: `Transparent`, style default: `GrayBrush3` from MahApps.Metro) |
 | `ShowCloseButton` (`bool`) | Show or hide a close button on the title bar. (property default: `false`) |
 | `ShowTitleBar` (`bool`) | Show or hides the title bar. (property default: `true`) |

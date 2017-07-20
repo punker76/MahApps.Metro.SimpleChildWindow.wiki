@@ -4,15 +4,15 @@ The `ShowChildWindowAsync` methods shows the given child window on the `MetroWin
 
 ```csharp
 public static Task ShowChildWindowAsync(
-		this Window window,
-		ChildWindow dialog,
-		OverlayFillBehavior overlayFillBehavior = OverlayFillBehavior.WindowContent)
+    this Window window,
+    ChildWindow dialog,
+    OverlayFillBehavior overlayFillBehavior = OverlayFillBehavior.WindowContent)
 { }
 
 public static Task ShowChildWindowAsync(
-		this Window window,
-		ChildWindow dialog,
-		Panel container)
+    this Window window,
+    ChildWindow dialog,
+    Panel container)
 { }
 ```
 
@@ -20,15 +20,15 @@ It's also possible to get a result from the child window after closing it.
 
 ```csharp
 public static Task<TResult> ShowChildWindowAsync<TResult>(
-		this Window window,
-		ChildWindow dialog,
-		OverlayFillBehavior overlayFillBehavior = OverlayFillBehavior.WindowContent)
+    this Window window,
+    ChildWindow dialog,
+    OverlayFillBehavior overlayFillBehavior = OverlayFillBehavior.WindowContent)
 { }
 
 public static Task<TResult> ShowChildWindowAsync<TResult>(
-		this Window window,
-		ChildWindow dialog,
-		Panel container)
+    this Window window,
+    ChildWindow dialog,
+    Panel container)
 { }
 ```
 
@@ -37,14 +37,14 @@ The `OverlayFillBehavior` parameter controls the fill behavior of the child wind
 ```csharp
 public enum OverlayFillBehavior
 {
-	/// <summary>
-	/// The overlay covers the full window
-	/// </summary>
-	FullWindow,
+    /// <summary>
+    /// The overlay covers the full window
+    /// </summary>
+    FullWindow,
 
-	/// <summary>
-	/// The overlay covers only then window content, so the window title bar is useable
-	/// </summary>
-	WindowContent
+    /// <summary>
+    /// The overlay covers only then window content, so the window title bar is useable
+    /// </summary>
+    WindowContent
 }
 ```

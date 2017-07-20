@@ -41,3 +41,15 @@
 | `TitleTemplate` (`DataTemplate`) | Gets or sets the title content template to show a custom title. (property default: `null`, style default: template with `TextBlock` and `Margin="4"` and `TextTrimming="CharacterEllipsis"` ) |
 | `TitleVerticalAlignment` (`VerticalAlignment`) | Gets or sets the title vertical alignment. (property default: `Center`) |
 | `VerticalContentAlignment` | Defines the vertical position of the child window. (property default: `Center`) |
+
+### Closing
+
+The `ChildWindow` has this method to close it explicit.
+
+```csharp
+public bool Close(object childWindowResult = null)
+```
+
+It will raise the `Closing` event and execute the `CloseButtonCommand`. After successfully closing the `ClosingFinished` event will be raised.
+
+You can pass a child window result if you use the `ShowChildWindowAsync` method from the `ChildWindowManager`.

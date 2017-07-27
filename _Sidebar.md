@@ -5,6 +5,12 @@
   * [Events][events]
 * [ChildWindowManager][childwindowmanager]
 * [Samples][samples]
+  * [Overlay with Opacity](https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki/Samples#overlay-with-opacity)
+  * [Stretch with Margin](https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki/Samples#stretch-with-margin)
+  * [Without Shadow](https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki/Samples#without-shadow)
+  * [AutoSize and GlowBrush](https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki/Samples#autosize-and-glowbrush)
+  * [Icon (IconTemplate)](https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki/Samples#icon-icontemplate)
+  * [Movable](https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki/Samples#movable)
 * [License][license]
 
 [home]: https://github.com/punker76/MahApps.Metro.SimpleChildWindow/wiki

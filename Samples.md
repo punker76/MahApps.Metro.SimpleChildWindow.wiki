@@ -94,10 +94,65 @@ A modal `ChildWindow` uses by default the `GrayBrush3` from [MahApps](http://mah
 
 ![image](https://user-images.githubusercontent.com/658431/28668510-6c0f9608-72d0-11e7-938a-ae08b95bb5dd.png)
 
-#### AutoSize
+#### AutoSize and GlowBrush
 
-![2014-12-13_23h46_32](https://user-images.githubusercontent.com/658431/28338629-dea8afba-6c09-11e7-8b7d-cf7e2db2fa82.png)
+```xaml
+<Grid x:Name="LayoutRoot">
+  <simpleChildWindow:ChildWindow x:Name="child03"
+                                 Title="Cool..."
+                                 BorderBrush="{DynamicResource AccentBaseColorBrush}"
+                                 BorderThickness="1"
+                                 GlowBrush="{DynamicResource AccentColorBrush}"
+                                 IsModal="False"
+                                 ShowCloseButton="True">
+    <!--  Content  -->
+  </simpleChildWindow:ChildWindow>
+</Grid>
+```
 
-#### With Icon or IconTemplate
+![image](https://user-images.githubusercontent.com/658431/28668724-8abc3ccc-72d1-11e7-96b1-28c1e5d59aef.png)
 
-![2014-12-14_21h20_55](https://user-images.githubusercontent.com/658431/28338630-deacb9ca-6c09-11e7-8bdf-054fb008afd6.png)
+#### Icon (IconTemplate)
+
+```xaml
+<Grid x:Name="LayoutRoot">
+  <simpleChildWindow:ChildWindow x:Name="child04"
+                                 Title="Cool..."
+                                 BorderBrush="{DynamicResource AccentBaseColorBrush}"
+                                 BorderThickness="1"
+                                 GlowBrush="{DynamicResource AccentColorBrush}"
+                                 ShowCloseButton="True">
+
+  <simpleChildWindow:ChildWindow.Icon>
+    <iconPacks:PackIconModern Width="22"
+                              Height="22"
+                              HorizontalAlignment="Center"
+                              VerticalAlignment="Center"
+                              Foreground="{DynamicResource IdealForegroundColorBrush}"
+                              Kind="Cog" />
+  </simpleChildWindow:ChildWindow.Icon>
+
+    <!--  Content  -->
+  </simpleChildWindow:ChildWindow>
+</Grid>
+```
+
+![image](https://user-images.githubusercontent.com/658431/28669029-bd6a0ef0-72d2-11e7-8d8e-b40610154a87.png)
+
+#### Movable
+
+```xaml
+<Grid x:Name="LayoutRoot">
+  <simpleChildWindow:ChildWindow x:Name="child05"
+                                 Title="Cool..."
+                                 BorderBrush="{DynamicResource AccentBaseColorBrush}"
+                                 BorderThickness="1"
+                                 GlowBrush="{DynamicResource AccentColorBrush}"
+                                 AllowMove="True"
+                                 ShowCloseButton="True">
+    <!--  Content  -->
+  </simpleChildWindow:ChildWindow>
+</Grid>
+```
+
+![image](https://user-images.githubusercontent.com/658431/28669055-d512d604-72d2-11e7-8347-e4eaefde83c2.png)

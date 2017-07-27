@@ -30,9 +30,32 @@ private async void OpenAChildWindow_OnButtonClick(object sender, RoutedEventArgs
 A modal `ChildWindow` uses by default the `GrayBrush3` from [MahApps](http://mahapps.com) for the `OverlayBrush`. So the overlay hides the complete content. You can use a `SolidColorBrush` with an opacity to make the overlay transparent.
 
 ```xaml
-<simpleChildWindow:ChildWindow.OverlayBrush>
-  <SolidColorBrush Opacity="0.8" Color="{StaticResource Gray2}" />
-</simpleChildWindow:ChildWindow.OverlayBrush>
+<simpleChildWindow:ChildWindow x:Class="MahApps.Metro.SimpleChildWindow.Demo.OpacityTestChildWindow"
+                               xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                               xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                               xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                               xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+                               xmlns:simpleChildWindow="clr-namespace:MahApps.Metro.SimpleChildWindow;assembly=MahApps.Metro.SimpleChildWindow"
+                               Title="Overlay with Opacity"
+                               Padding="15"
+                               d:DesignHeight="300"
+                               d:DesignWidth="300"
+                               AllowMove="True"
+                               ShowCloseButton="True"
+                               mc:Ignorable="d">
+
+  <simpleChildWindow:ChildWindow.OverlayBrush>
+    <SolidColorBrush Opacity="0.8" Color="{StaticResource Gray2}" />
+  </simpleChildWindow:ChildWindow.OverlayBrush>
+
+  <StackPanel Margin="20">
+    <StackPanel Orientation="Horizontal">
+      <Button Margin="5" Content="Import" />
+      <Button Margin="5" Content="Export" />
+      <Button Margin="5" Content="Reset To Default" />
+    </StackPanel>
+  </StackPanel>
+</simpleChildWindow:ChildWindow>
 ```
 
 ![image](https://user-images.githubusercontent.com/658431/28667983-2dc89d38-72ce-11e7-9195-b5cc56ebb095.png)

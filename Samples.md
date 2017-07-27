@@ -25,6 +25,18 @@ private async void OpenAChildWindow_OnButtonClick(object sender, RoutedEventArgs
 }
 ```
 
+#### Overlay with Opacity
+
+A modal `ChildWindow` uses by default the `GrayBrush3` from [MahApps](http://mahapps.com) for the `OverlayBrush`. So the overlay hides the complete content. You can use a `SolidColorBrush` with an opacity to make the overlay transparent.
+
+```xaml
+<simpleChildWindow:ChildWindow.OverlayBrush>
+  <SolidColorBrush Opacity="0.8" Color="{StaticResource Gray2}" />
+</simpleChildWindow:ChildWindow.OverlayBrush>
+```
+
+![image](https://user-images.githubusercontent.com/658431/28667983-2dc89d38-72ce-11e7-9195-b5cc56ebb095.png)
+
 #### Stretch with Margin
 
 ![2014-12-13_23h46_00](https://user-images.githubusercontent.com/658431/28338627-de8c2890-6c09-11e7-99c3-c424e2c588a2.png)

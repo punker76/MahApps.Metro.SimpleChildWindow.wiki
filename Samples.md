@@ -58,15 +58,41 @@ A modal `ChildWindow` uses by default the `GrayBrush3` from [MahApps](http://mah
 </simpleChildWindow:ChildWindow>
 ```
 
-![image](https://user-images.githubusercontent.com/658431/28667983-2dc89d38-72ce-11e7-9195-b5cc56ebb095.png)
+![image](https://user-images.githubusercontent.com/658431/28668425-fa131a98-72cf-11e7-87fa-b90e26fba1e5.png)
 
 #### Stretch with Margin
 
-![2014-12-13_23h46_00](https://user-images.githubusercontent.com/658431/28338627-de8c2890-6c09-11e7-99c3-c424e2c588a2.png)
+```xaml
+<Grid x:Name="LayoutRoot">
+  <simpleChildWindow:ChildWindow x:Name="child01"
+                                 Title="TestChild 1"
+                                 Padding="15"
+                                 HorizontalContentAlignment="Stretch"
+                                 VerticalContentAlignment="Stretch"
+                                 CloseByEscape="False"
+                                 IsAutoCloseEnabled="True">
+    <!--  Content  -->
+  </simpleChildWindow:ChildWindow>
+</Grid>
+```
+
+![image](https://user-images.githubusercontent.com/658431/28668331-7d439786-72cf-11e7-86ba-576324679e52.png)
 
 #### Without Shadow
 
-![2014-12-13_23h46_16](https://user-images.githubusercontent.com/658431/28338628-dea5f8e2-6c09-11e7-8349-8bce5cf7a1c8.png)
+```xaml
+<Grid x:Name="LayoutRoot">
+  <simpleChildWindow:ChildWindow x:Name="child02"
+                                 Title="Testing..."
+                                 ChildWindowHeight="300"
+                                 ChildWindowWidth="400"
+                                 EnableDropShadow="False">
+    <!--  Content  -->
+  </simpleChildWindow:ChildWindow>
+</Grid>
+```
+
+![image](https://user-images.githubusercontent.com/658431/28668510-6c0f9608-72d0-11e7-938a-ae08b95bb5dd.png)
 
 #### AutoSize
 

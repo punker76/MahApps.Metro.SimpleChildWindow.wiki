@@ -46,8 +46,9 @@ A modal `ChildWindow` uses by default the `GrayBrush3` from [MahApps](http://mah
 
   <simpleChildWindow:ChildWindow.OverlayBrush>
     <SolidColorBrush Opacity="0.8" Color="{StaticResource Gray2}" />
-    <!--  or like the MahApps overlay  -->
+    <!--  or like the MahApps overlay
     <SolidColorBrush Opacity="0.7" Color="{StaticResource BlackColor}" />
+    -->
   </simpleChildWindow:ChildWindow.OverlayBrush>
 
   <StackPanel Margin="20">
